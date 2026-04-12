@@ -2,4 +2,4 @@
 
 # I Used To FiveM Developer & UI Designer
 
-![Uploading rin shima.gif…]()
+![til](./app/assets/gif/rinshima.gif)
