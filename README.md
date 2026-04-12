@@ -2,4 +2,4 @@
 
 # I Used To FiveM Developer & UI Designer
 
-![til](./app/assets/gif/rinshima.gif)
+![demo video](./assets/gif/rinshima.gif)
