@@ -2,4 +2,4 @@
 
 # I Used To FiveM Developer & UI Designer
 
-![demo video](./assets/gif/rinshima.gif)
+<img src="./assets/gif/rinshima.gif" width="500" alt="demo video">
