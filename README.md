@@ -40,9 +40,15 @@ return camper
 </td>
 <td width="44%" valign="top" align="center">
 
-<img src="./assets/gif/rinshima.gif" width="100%" alt="Rin brewing something warm at the campsite">
+<!-- CAMPER:START -->
+<img src="./assets/gif/nadeshiko-3.gif" width="100%" alt="Nadeshiko Kagamihara at the campsite">
 <br>
-<sub><i>Rin is brewing. Nadeshiko is late again, bringing food for five.</i></sub>
+<img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F%20Midday%20trail-%E2%9C%BF%20Nadeshiko%20Kagamihara-ff8fb5?style=flat-square&labelColor=221d42" alt="☀️ Midday trail: Nadeshiko Kagamihara">
+<br>
+<sub><i>Hot pot tonight! Everyone brings one ingredient.</i></sub>
+<!-- CAMPER:END -->
+<br>
+<sub>🔄 <i>Camper on duty changes every 2 hours</i></sub>
 
 </td>
 </tr>

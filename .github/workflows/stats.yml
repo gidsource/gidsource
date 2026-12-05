@@ -1,20 +1,27 @@
-name: Campsite stats
+name: Campsite refresh
 
+# Every 2 hours: pick a new "camper on duty" GIF + caption for the README
+# and rebuild the self-hosted stat cards.
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 */2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - scripts/build-stats.js
+      - scripts/camper.js
       - .github/workflows/stats.yml
 
 permissions:
   contents: write
 
+concurrency:
+  group: campsite-refresh
+  cancel-in-progress: false
+
 jobs:
-  build:
+  refresh:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,6 +29,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+
+      - name: Rotate camper on duty
+        run: node scripts/camper.js
 
       - name: Build stat cards
         run: node scripts/build-stats.js
@@ -33,10 +43,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/svg/stats
+          git add README.md assets/svg/stats
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "chore: update campsite stats"
+            git commit -m "chore: campsite refresh"
+            git pull --rebase
             git push
           fi
