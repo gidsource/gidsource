@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 200" width="350" height="200" role="img" aria-label="Most used languages">
+  <defs><symbol id="nade" viewBox="-20 -20 40 40"><path id="petal" d="M0 0 C-7 -5 -8 -12 -6 -17 L-3.5 -14 L-1.5 -18.5 L0 -15 L1.5 -18.5 L3.5 -14 L6 -17 C8 -12 7 -5 0 0 Z"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="3.4" fill="#c2255c"/></symbol><clipPath id="bar"><rect x="26" y="56" width="298" height="10" rx="5"/></clipPath><style>text { font-family: 'Nunito','M PLUS Rounded 1c','Segoe UI','Helvetica Neue',Arial,sans-serif; } @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style></defs>
+  <rect x="1" y="1" width="348" height="198" rx="18" fill="#1c1838" stroke="#ff8fb5" stroke-opacity=".7" stroke-width="1.5"/>
+  <path d="M180 199 L235 148 L268 174 L302 130 L349 178 L349 181 A18 18 0 0 1 331 199 Z" fill="#ff8fb5" opacity=".06"/>
+  <use href="#nade" x="26" y="22" width="20" height="20" fill="#ff8fb5"/><text x="54" y="38" font-size="19" font-weight="800" fill="#ff8fb5">Favorite Snacks</text>
+  <g clip-path="url(#bar)"><rect x="26.0" y="56" width="230.4" height="10" fill="#ff8fb5"/><rect x="256.4" y="56" width="67.6" height="10" fill="#5fb3d9"/></g>
+  <g><use href="#nade" x="26" y="85" width="14" height="14" fill="#ff8fb5"/><text x="46" y="96" font-size="13.5" font-weight="700" fill="#dcd3f2">Python <tspan fill="#fff4f8" font-weight="800">77.3%</tspan></text></g>
+  <g><use href="#nade" x="182" y="85" width="14" height="14" fill="#5fb3d9"/><text x="202" y="96" font-size="13.5" font-weight="700" fill="#dcd3f2">HTML <tspan fill="#fff4f8" font-weight="800">22.7%</tspan></text></g>
+</svg>

@@ -110,12 +110,14 @@ Every member of the club carries a different part of my work. Nadeshiko leads, o
 ## 📊 Trail Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gidsource&show_icons=true&border_radius=18&bg_color=1c1838&title_color=ff8fb5&icon_color=ffd36b&text_color=dcd3f2&border_color=ff8fb5&rank_icon=github&custom_title=Campsite%20Stats" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gidsource&layout=compact&border_radius=18&bg_color=1c1838&title_color=ff8fb5&text_color=dcd3f2&border_color=ff8fb5&custom_title=Favorite%20Snacks" alt="Top languages">
+  <img height="170" src="./assets/svg/stats/stats.svg" alt="Campsite stats">
+  <img height="170" src="./assets/svg/stats/langs.svg" alt="Favorite languages">
   <br>
   <img src="https://streak-stats.demolab.com?user=gidsource&background=1C1838&border=FF8FB5&stroke=FF8FB5&ring=FF8FB5&fire=FF9F43&currStreakNum=FFF4F8&sideNums=FFF4F8&currStreakLabel=FF8FB5&sideLabels=DCD3F2&dates=B8A4E3&border_radius=18" alt="Streak">
   <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gidsource&bg_color=1c1838&color=dcd3f2&line=ff8fb5&point=ffd36b&area=true&area_color=ff8fb5&hide_border=true&radius=18&title_color=ff8fb5&custom_title=Hiking%20Log" width="100%" alt="Contribution graph">
+  <img src="./assets/svg/stats/activity.svg" width="100%" alt="Contribution calendar">
+  <br>
+  <sub>Stat cards are built by <code>scripts/build-stats.js</code> and refreshed every 6 hours by GitHub Actions.</sub>
 </div>
 
 <img src="./assets/svg/divider.svg" width="100%" alt="">
