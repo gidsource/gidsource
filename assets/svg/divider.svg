@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-label="divider">
+  <defs>
+    <symbol id="nade" viewBox="-20 -20 40 40">
+      <path id="petal" d="M0 0 C-7 -5 -8 -12 -6 -17 L-3.5 -14 L-1.5 -18.5 L0 -15 L1.5 -18.5 L3.5 -14 L6 -17 C8 -12 7 -5 0 0 Z"/>
+      <use href="#petal" transform="rotate(72)"/>
+      <use href="#petal" transform="rotate(144)"/>
+      <use href="#petal" transform="rotate(216)"/>
+      <use href="#petal" transform="rotate(288)"/>
+      <circle r="3.4" fill="#c2255c"/>
+    </symbol>
+    <style>.f { transform-box: fill-box; transform-origin: 50% 0; animation: w 2.4s ease-in-out infinite; } .f1{animation-delay:.4s}.f2{animation-delay:.8s}.f3{animation-delay:1.2s}.f4{animation-delay:1.6s} @keyframes w { 0%,100% { transform: rotate(-7deg) } 50% { transform: rotate(7deg) } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  </defs>
+  <path d="M40 22 L500 22" stroke="#ff8fb5" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <path d="M700 22 L1160 22" stroke="#ff8fb5" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <path d="M530 12 Q600 22 670 12" stroke="#b9a9d6" stroke-width="1.2" fill="none"/>
+  <path class="f f0" d="M540 14 L558 14 L549 32 Z" fill="#ff8fb5"/><path class="f f1" d="M566 14 L584 14 L575 32 Z" fill="#5fb3d9"/><path class="f f2" d="M592 14 L610 14 L601 32 Z" fill="#ff9f43"/><path class="f f3" d="M618 14 L636 14 L627 32 Z" fill="#ffd36b"/><path class="f f4" d="M644 14 L662 14 L653 32 Z" fill="#b8a4e3"/>
+  <use href="#nade" x="506" y="10" width="22" height="22" fill="#ff9ec0"/>
+  <use href="#nade" x="672" y="10" width="22" height="22" fill="#ff9ec0"/>
+</svg>
