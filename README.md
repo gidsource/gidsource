@@ -41,11 +41,11 @@ return camper
 <td width="44%" valign="top" align="center">
 
 <!-- CAMPER:START -->
-<img src="./assets/gif/rin-2.gif" width="100%" alt="Rin Shima at the campsite">
+<img src="./assets/gif/ena-3.gif" width="100%" alt="Ena Saitou & Chikuwa at the campsite">
 <br>
-<img src="https://img.shields.io/badge/%F0%9F%8C%99%20Night%20camp-%F0%9F%93%96%20Rin%20Shima-5fb3d9?style=flat-square&labelColor=221d42" alt="🌙 Night camp: Rin Shima">
+<img src="https://img.shields.io/badge/%F0%9F%8C%85%20Morning%20camp-%F0%9F%90%BE%20Ena%20Saitou%20%26%20Chikuwa-b8a4e3?style=flat-square&labelColor=221d42" alt="🌅 Morning camp: Ena Saitou & Chikuwa">
 <br>
-<sub><i>Rode a scooter for hours for this view. Worth it.</i></sub>
+<sub><i>Ena is chilling. The bots are not.</i></sub>
 <!-- CAMPER:END -->
 <br>
 <sub>🔄 <i>Camper on duty changes every 2 hours</i></sub>
