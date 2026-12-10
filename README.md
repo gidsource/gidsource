@@ -41,11 +41,11 @@ return camper
 <td width="44%" valign="top" align="center">
 
 <!-- CAMPER:START -->
-<img src="./assets/gif/club-1.gif" width="100%" alt="The whole club at the campsite">
+<img src="./assets/gif/nadeshiko-5.gif" width="100%" alt="Nadeshiko Kagamihara at the campsite">
 <br>
-<img src="https://img.shields.io/badge/%F0%9F%8C%99%20Night%20camp-%E2%96%B3%20The%20whole%20club-ff8fb5?style=flat-square&labelColor=221d42" alt="🌙 Night camp: The whole club">
+<img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F%20Midday%20trail-%E2%9C%BF%20Nadeshiko%20Kagamihara-ff8fb5?style=flat-square&labelColor=221d42" alt="☀️ Midday trail: Nadeshiko Kagamihara">
 <br>
-<sub><i>The whole Outdoor Activities Club is here. Someone light the fire!</i></sub>
+<sub><i>Curry noodles taste ten times better outdoors. That's science.</i></sub>
 <!-- CAMPER:END -->
 <br>
 <sub>🔄 <i>Camper on duty changes every 2 hours</i></sub>
