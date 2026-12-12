@@ -5,13 +5,13 @@
   <path d="M325 199 L380 148 L413 174 L447 130 L494 178 L494 181 A18 18 0 0 1 476 199 Z" fill="#ff8fb5" opacity=".06"/>
   <use href="#nade" x="26" y="22" width="20" height="20" fill="#ff8fb5"/><text x="54" y="38" font-size="19" font-weight="800" fill="#ff8fb5">Campsite Stats</text>
   <g transform="translate(28 70)"><path d="M0 4 L6 -6 L12 4 Z" fill="#ffd36b"/><text x="22" y="4" font-size="14" font-weight="700" fill="#dcd3f2">Stars collected:</text><text x="282" y="4" font-size="14" font-weight="800" fill="#fff4f8" text-anchor="end">0</text></g>
-  <g transform="translate(28 96)"><path d="M0 4 L6 -6 L12 4 Z" fill="#ff8fb5"/><text x="22" y="4" font-size="14" font-weight="700" fill="#dcd3f2">Contributions (last year):</text><text x="282" y="4" font-size="14" font-weight="800" fill="#fff4f8" text-anchor="end">49</text></g>
-  <g transform="translate(28 122)"><path d="M0 4 L6 -6 L12 4 Z" fill="#5fb3d9"/><text x="22" y="4" font-size="14" font-weight="700" fill="#dcd3f2">Commits this year:</text><text x="282" y="4" font-size="14" font-weight="800" fill="#fff4f8" text-anchor="end">42</text></g>
+  <g transform="translate(28 96)"><path d="M0 4 L6 -6 L12 4 Z" fill="#ff8fb5"/><text x="22" y="4" font-size="14" font-weight="700" fill="#dcd3f2">Contributions (last year):</text><text x="282" y="4" font-size="14" font-weight="800" fill="#fff4f8" text-anchor="end">50</text></g>
+  <g transform="translate(28 122)"><path d="M0 4 L6 -6 L12 4 Z" fill="#5fb3d9"/><text x="22" y="4" font-size="14" font-weight="700" fill="#dcd3f2">Commits this year:</text><text x="282" y="4" font-size="14" font-weight="800" fill="#fff4f8" text-anchor="end">43</text></g>
   <g transform="translate(28 148)"><path d="M0 4 L6 -6 L12 4 Z" fill="#ff9f43"/><text x="22" y="4" font-size="14" font-weight="700" fill="#dcd3f2">Longest streak (days):</text><text x="282" y="4" font-size="14" font-weight="800" fill="#fff4f8" text-anchor="end">2</text></g>
   <g transform="translate(28 174)"><path d="M0 4 L6 -6 L12 4 Z" fill="#b8a4e3"/><text x="22" y="4" font-size="14" font-weight="700" fill="#dcd3f2">Public repos:</text><text x="282" y="4" font-size="14" font-weight="800" fill="#fff4f8" text-anchor="end">3</text></g>
   <g transform="translate(403 112)">
     <circle r="42" fill="none" stroke="#ff8fb5" stroke-opacity=".18" stroke-width="8"/>
-    <circle class="ring" r="42" fill="none" stroke="#ff8fb5" stroke-width="8" stroke-linecap="round" stroke-dasharray="263.89378290154264" stroke-dashoffset="254.1" transform="rotate(-90)"/>
+    <circle class="ring" r="42" fill="none" stroke="#ff8fb5" stroke-width="8" stroke-linecap="round" stroke-dasharray="263.89378290154264" stroke-dashoffset="244.3" transform="rotate(-90)"/>
     <path d="M-16 8 L0 -18 L16 8 Z" fill="#ff8fab"/><path d="M0 -8 L-5 8 L5 8 Z" fill="#ffe2a8"/>
     <path class="fl" d="M22 -2 C27 3 28 8 26 11 C24 14 18 14 17 11 C15 8 17 3 22 -2 Z" fill="#ff8a3d" transform="translate(-6 -4)"/>
     <text y="30" text-anchor="middle" font-size="13" font-weight="900" fill="#fff4f8">Lv. 5</text>
