@@ -41,11 +41,11 @@ return camper
 <td width="44%" valign="top" align="center">
 
 <!-- CAMPER:START -->
-<img src="./assets/gif/aoi-3.gif" width="100%" alt="Aoi Inuyama at the campsite">
+<img src="./assets/gif/nadeshiko-3.gif" width="100%" alt="Nadeshiko Kagamihara at the campsite">
 <br>
-<img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F%20Midday%20trail-%F0%9F%8D%B3%20Aoi%20Inuyama-ffd36b?style=flat-square&labelColor=221d42" alt="☀️ Midday trail: Aoi Inuyama">
+<img src="https://img.shields.io/badge/%F0%9F%8C%85%20Morning%20camp-%E2%9C%BF%20Nadeshiko%20Kagamihara-ff8fb5?style=flat-square&labelColor=221d42" alt="🌅 Morning camp: Nadeshiko Kagamihara">
 <br>
-<sub><i>Aoi is cooking. The UI smells great.</i></sub>
+<sub><i>Packed the tent, packed the snacks, forgot nothing. Probably.</i></sub>
 <!-- CAMPER:END -->
 <br>
 <sub>🔄 <i>Camper on duty changes every 2 hours</i></sub>
