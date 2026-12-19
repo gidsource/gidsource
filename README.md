@@ -41,11 +41,11 @@ return camper
 <td width="44%" valign="top" align="center">
 
 <!-- CAMPER:START -->
-<img src="./assets/gif/rin-5.gif" width="100%" alt="Rin Shima at the campsite">
+<img src="./assets/gif/rinshima.gif" width="100%" alt="Rin Shima at the campsite">
 <br>
-<img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F%20Midday%20trail-%F0%9F%93%96%20Rin%20Shima-5fb3d9?style=flat-square&labelColor=221d42" alt="☀️ Midday trail: Rin Shima">
+<img src="https://img.shields.io/badge/%F0%9F%8C%99%20Night%20camp-%F0%9F%93%96%20Rin%20Shima-5fb3d9?style=flat-square&labelColor=221d42" alt="🌙 Night camp: Rin Shima">
 <br>
-<sub><i>A good book, a warm drink and a long compile.</i></sub>
+<sub><i>Rin is brewing. Nadeshiko is late again, bringing food for five.</i></sub>
 <!-- CAMPER:END -->
 <br>
 <sub>🔄 <i>Camper on duty changes every 2 hours</i></sub>
