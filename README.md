@@ -41,11 +41,11 @@ return camper
 <td width="44%" valign="top" align="center">
 
 <!-- CAMPER:START -->
-<img src="./assets/gif/nadeshiko-1.gif" width="100%" alt="Nadeshiko Kagamihara at the campsite">
+<img src="./assets/gif/rin-3.gif" width="100%" alt="Rin Shima at the campsite">
 <br>
-<img src="https://img.shields.io/badge/%F0%9F%8C%99%20Night%20camp-%E2%9C%BF%20Nadeshiko%20Kagamihara-ff8fb5?style=flat-square&labelColor=221d42" alt="🌙 Night camp: Nadeshiko Kagamihara">
+<img src="https://img.shields.io/badge/%F0%9F%8C%99%20Night%20camp-%F0%9F%93%96%20Rin%20Shima-5fb3d9?style=flat-square&labelColor=221d42" alt="🌙 Night camp: Rin Shima">
 <br>
-<sub><i>Nadeshiko is cheering for this commit. Ganbare!</i></sub>
+<sub><i>Rode a scooter for hours for this view. Worth it.</i></sub>
 <!-- CAMPER:END -->
 <br>
 <sub>🔄 <i>Camper on duty changes every 2 hours</i></sub>
