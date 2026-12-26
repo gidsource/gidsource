@@ -41,9 +41,9 @@ return camper
 <td width="44%" valign="top" align="center">
 
 <!-- CAMPER:START -->
-<img src="./assets/gif/nadeshiko-6.gif" width="100%" alt="Nadeshiko Kagamihara at the campsite">
+<img src="./assets/gif/nadeshiko-5.gif" width="100%" alt="Nadeshiko Kagamihara at the campsite">
 <br>
-<img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F%20Midday%20trail-%E2%9C%BF%20Nadeshiko%20Kagamihara-ff8fb5?style=flat-square&labelColor=221d42" alt="☀️ Midday trail: Nadeshiko Kagamihara">
+<img src="https://img.shields.io/badge/%F0%9F%8C%87%20Sunset%20hour-%E2%9C%BF%20Nadeshiko%20Kagamihara-ff8fb5?style=flat-square&labelColor=221d42" alt="🌇 Sunset hour: Nadeshiko Kagamihara">
 <br>
 <sub><i>Nadeshiko is cheering for this commit. Ganbare!</i></sub>
 <!-- CAMPER:END -->
